@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda | Santa Monica Studio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="IMG/favicon-16x16.png">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Santa Monica Studio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Más</a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                            <li><a class="dropdown-item" href="estudio.html">Nuestro Estudio</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div style="height:80px"></div>
+    <section class="container text-center my-5">
+        <h1 class="fw-bold">Nuestros Productos</h1>
+        <p class="text-muted">Merchandising oficial inspirado en God of War</p>
+    </section>
+    <section class="container mb-5">
+        <ul class="nav nav-tabs justify-content-center" id="productosTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ropa" type="button">
+                    Ropa
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tecnologia" type="button">
+                    Tecnología
+                </button>
+            </li>
+        </ul>
+        <div class="tab-content mt-4">
+            <div class="tab-pane fade show active" id="ropa">
+                <h5 class="mb-4">Categoría Ropa</h5>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="IMG/camiseta.jpg" class="card-img-top" alt="Camiseta Kratos">
+                            <div class="card-body">
+                                <span class="badge bg-danger mb-2">Nuevo</span>
+                                <h5 class="card-title">Camiseta Kratos</h5>
+                                <p class="card-text small">Algodón 100%, diseño exclusivo.</p>
+                                <button class="btn btn-primary btn-sm" data-bs-toggle="tooltip"
+                                    title="Producto oficial">Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="IMG/sudadera.jpg" class="card-img-top" alt="Sudadera God of War">
+                            <div class="card-body">
+                                <span class="badge bg-warning text-dark mb-2">Popular</span>
+                                <h5 class="card-title">Sudadera God of War</h5>
+                                <p class="card-text small">Edición limitada PlayStation.</p>
+                                <button class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Envío gratis">Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="IMG/gorra.jpg" class="card-img-top" alt="Gorra Santa Monica Studio">
+                            <div class="card-body">
+                                <span class="badge bg-success mb-2">Disponible</span>
+                                <h5 class="card-title">Gorra SMS</h5>
+                                <p class="card-text small">Ajustable, bordado premium.</p>
+                                <button class="btn btn-primary btn-sm" data-bs-toggle="tooltip" title="Alta calidad">Comprar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="tecnologia">
+                <h5 class="mb-4">Categoría Tecnología</h5>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="IMG/mando.jpg" class="card-img-top" alt="Control DualSense">
+                            <div class="card-body">
+                                <h5 class="card-title">Control DualSense</h5>
+                                <p class="card-text small">Experiencia inmersiva PlayStation 5.</p>
+                                <a href="#" class="btn btn-success btn-sm">Ver especificaciones</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="IMG/audifonos.jpg" class="card-img-top" alt="Audífonos Gaming">
+                            <div class="card-body">
+                                <h5 class="card-title">Audífonos Gaming</h5>
+                                <p class="card-text small">Sonido 3D envolvente.</p>
+                                <a href="#" class="btn btn-success btn-sm">Ver especificaciones</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="IMG/teclado.jpg" class="card-img-top" alt="Teclado mecánico">
+                            <div class="card-body">
+                                <h5 class="card-title">Teclado Mecánico</h5>
+                                <p class="card-text small">Iluminación RGB y switches premium.</p>
+                                <a href="#" class="btn btn-success btn-sm">Ver especificaciones</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <div class="mb-3">
+                <a href="https://www.instagram.com/santamonicastudio/" target="_blank" class="text-white fs-4 me-3"><i class="bi bi-instagram"></i></a>
+                <a href="https://twitter.com/santamonicastd" target="_blank" class="text-white fs-4 me-3"><i class="bi bi-twitter-x"></i></a>
+                <a href="https://www.youtube.com/@SantaMonicaStudio" target="_blank" class="text-white fs-4"><i class="bi bi-youtube"></i></a>
+            </div>
+            <small>Evaluación Integral ISIL © 2025-II</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(el => new bootstrap.Tooltip(el))
+    </script>
+</body>
+</html>
